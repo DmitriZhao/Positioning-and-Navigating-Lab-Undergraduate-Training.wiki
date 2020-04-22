@@ -2,7 +2,7 @@
 
 在[入门篇](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-Basic)中，我们配置了Ubuntu的国内软件源。以清华源为例，还有很多软件的软件源有国内镜像，如pypi、anaconda、docker-ce、ROS等。不过，开源社区中更多的资源并没有镜像；同时，还有一些存储在AWS、Azure、GCP等云上的静态数据，直接访问是非常缓慢的，这时候就要借助代理服务器。
 
-假设读者已经拥有一个v2ray节点，并安装好了Qv2ray客户端。我们查看当前的socks5与http代理端口：
+假设读者已经拥有一个v2ray节点，并安装好了客户端。这里以Qv2ray为例，我们查看当前的socks5与http代理端口：
 ![qv2ray](Dev-Guide-Proxy/01_qv2ray.png)
 
 接着，我们安装proxychains
