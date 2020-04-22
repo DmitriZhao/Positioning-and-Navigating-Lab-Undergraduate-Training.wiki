@@ -37,4 +37,6 @@ CMake项目的构建步骤一般是:
 
         sudo apt install libopencv-dev libeigen3-dev
 
-唯一需要自己编译的就是[Pangolin](https://github.com/stevenlovegrove/Pangolin)，这里留给大家作为练习，根据它的README来编译安装。
+唯一需要自己编译的就是[Pangolin](https://github.com/stevenlovegrove/Pangolin)。
+
+这里将ORB-SLAM2的构建留给大家作为练习，请大家尝试根据它的README来编译安装。
