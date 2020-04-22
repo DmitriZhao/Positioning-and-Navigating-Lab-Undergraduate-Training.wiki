@@ -67,7 +67,7 @@ zsh相比默认的bash，能够更方便地安装各种插件，显示各种状�
 
 接着安装oh-my-zsh与插件：
 
-（如果这里因为网络问题卡住，可以参考代理配置篇：链接）
+（如果这里因为网络问题卡住，可以参考[代理配置篇](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-Proxy)）
 
         sh -c "$(curl -fsSL https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 
