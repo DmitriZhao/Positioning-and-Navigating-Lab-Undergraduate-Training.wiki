@@ -21,6 +21,8 @@
 
         alias pc='proxychains '
 
+此后，在运行需要代理的命令时，只要在前面加上`pc `就好了。
+
 进行测试！首先查看当前IP
 
 ![ipip](Dev-Guide-Proxy/02_proxychains.png)
