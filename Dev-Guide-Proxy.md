@@ -5,6 +5,8 @@
 假设读者已经拥有一个v2ray节点，并安装好了客户端。这里以Qv2ray为例，我们查看当前的socks5与http代理端口：
 ![qv2ray](Dev-Guide-Proxy/01_qv2ray.png)
 
+可以看到，这里分别是`10808`与`10809`。
+
 接着，我们安装proxychains
 
         sudo apt install -y proxychains
