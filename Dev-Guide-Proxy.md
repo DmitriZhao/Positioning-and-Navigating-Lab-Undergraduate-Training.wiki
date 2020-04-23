@@ -30,6 +30,11 @@
 
     alias pc='proxychains '
 
+通过source来应用更改
+
+    source ~/.bashrc    # for bash
+    source ~/.zshrc     # for zsh
+
 进行测试！首先查看当前IP
 
 ![ipip](Dev-Guide-Proxy/02_proxychains.png)
