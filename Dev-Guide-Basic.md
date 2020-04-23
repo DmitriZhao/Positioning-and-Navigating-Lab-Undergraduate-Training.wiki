@@ -30,11 +30,11 @@
 5. 根据系统版本寻找国内镜像源，以[清华源](https://mirror.tuna.tsinghua.edu.cn/help/ubuntu)为例：
     执行以下命令，将旧的软件源配置文件进行备份：
 
-        sudo mv /etc/apt/sources.list /etc/apt/sources.list.bak
+    sudo mv /etc/apt/sources.list /etc/apt/sources.list.bak
 
     创建新的配置文件：
 
-        sudo nano /etc/apt/sources.list
+    sudo nano /etc/apt/sources.list
 
     将找到的源列表（如下图）粘贴到终端中。值得注意的是，终端中复制、粘贴的快捷键分别为`Ctrl + Shift + C`与`Ctrl + Shift + V`。
 
@@ -44,11 +44,11 @@
 
 6. 测试！在终端中运行
 
-        sudo apt update
+    sudo apt update
 
     来升级软件列表；运行
 
-        sudo apt upgrade -y
+    sudo apt upgrade -y
 
     来升级Linux系统中的软件包。
 
@@ -63,57 +63,57 @@ zsh相比默认的bash，能够更方便地安装各种插件，显示各种状�
 
 首先安装zsh：
 
-        sudo apt install -y zsh
+    sudo apt install -y zsh
 
 接着安装oh-my-zsh与插件：
 
 （如果这里因为网络问题卡住，可以参考[代理配置篇](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-Proxy)）
 
-        sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+    sh -c "$(wget -qO- https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 
-        git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
+    git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
 
-        git clone https://github.com/zsh-users/zsh-autosuggestions $ZSH_CUSTOM/plugins/zsh-autosuggestions
+    git clone https://github.com/zsh-users/zsh-autosuggestions $ZSH_CUSTOM/plugins/zsh-autosuggestions
 
-        git clone https://github.com/zsh-users/zsh-completions ${ZSH_CUSTOM:=~/.oh-my-zsh/custom}/plugins/zsh-completions
+    git clone https://github.com/zsh-users/zsh-completions ${ZSH_CUSTOM:=~/.oh-my-zsh/custom}/plugins/zsh-completions
 
 备份旧的zshrc
 
-        mv ~/.zshrc ~/.zshrc.bak
+    mv ~/.zshrc ~/.zshrc.bak
 
 创建新的zshrc
 
-        cat << EOF > ~/.zshrc
-        export ZSH="$HOME/.oh-my-zsh"
-        ZSH_THEME="ys"
-        plugins=(git
-                bgnotify
-                zsh-completions
-                zsh-autosuggestions
-                zsh-syntax-highlighting
-                )
-        source $ZSH/oh-my-zsh.sh
-        EOF
+    cat << EOF > ~/.zshrc
+    export ZSH="$HOME/.oh-my-zsh"
+    ZSH_THEME="ys"
+    plugins=(git
+        bgnotify
+        zsh-completions
+        zsh-autosuggestions
+        zsh-syntax-highlighting
+        )
+    source $ZSH/oh-my-zsh.sh
+    EOF
 
 将zsh设为默认shell (重新登录后生效):
 
-        chsh -s $(which zsh)
+    chsh -s $(which zsh)
 
 如果当前在bash下，运行zsh
 
-        zsh
+    zsh
 
 如果已经在zsh下
 
-        source ~/.zshrc
+    source ~/.zshrc
 
 来使配置文件生效。上述命令也可以简写为
 
-        . ~/.zshrc
+    . ~/.zshrc
 
 试试运行screenfetch
 
-        sudo apt install -y screenfetch
-        screenfetch
+    sudo apt install -y screenfetch
+    screenfetch
 
 ![screenfetch](Dev-Guide-Basic/08_screenfetch.png)

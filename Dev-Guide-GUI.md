@@ -13,9 +13,18 @@
 在下面的设置选项中，需要将Native opengl取消勾选：
 ![vcx-opengl-selection](Dev-Guide-GUI/02_gl.png)
 
-完成设置后打开WSL终端，安装mesa-utils
+完成设置后打开WSL终端，在`~/.bashrc`或`~/.zshrc`的末尾添加
 
-        sudo apt-get install mesa-utils
+    export DISPLAY=:0
+
+保存后source一下
+
+    . ~/.bashrc     # for bash
+    . ~/.zshrc      # for zsh
+
+接下来进行测试，安装mesa-utils
+
+    sudo apt-get install mesa-utils
 
 接着尝试运行glxgears，看到转动的齿轮则成功
 

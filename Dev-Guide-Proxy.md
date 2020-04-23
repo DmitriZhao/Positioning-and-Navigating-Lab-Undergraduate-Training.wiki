@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # 开发指南-代理篇
 
 在[入门篇](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-Basic)中，我们配置了Ubuntu的国内软件源。以清华源为例，还有很多软件的软件源有国内镜像，如pypi、anaconda、docker-ce、ROS等。不过，开源社区中更多的资源并没有镜像；同时，还有一些存储在AWS、Azure、GCP等云上的静态数据，直接访问是非常缓慢的，这时候就要借助代理服务器。
@@ -8,17 +7,28 @@
 
 接着，我们安装proxychains
 
-        sudo apt install -y proxychains
+    sudo apt install -y proxychains
+    mkdir ~/.proxychains
 
-编辑`~/.proxychains/proxychains.conf`，加上
+选择一款文本编辑器打开`~/.proxychains/proxychains.conf`，例如调用Windows下的VSCode
 
-        socks5 127.0.0.1 10808
+    code ~/.proxychains/proxychains.conf
+
+写入
+
+    socks5 127.0.0.1 10808
+
+并保存。
+
+这里文本编辑的过程也可以用一行简单的命令来完成：
+
+    echo "socks5 127.0.0.1 10808" > ~/.proxychains/proxychains.conf
 
 这里的`10808`即为刚才查看到的socks5端口。
 
 建议为proxychains设置快捷命令，方便使用。bash用户编辑`~/.bashrc`，zsh用户编辑`~/.zshrc`，在文件末尾加上：
 
-        alias pc='proxychains '
+    alias pc='proxychains '
 
 进行测试！首先查看当前IP
 
@@ -34,9 +44,9 @@
 
 为了方便起见，在`~/.bashrc`或`~/.zshrc`加入如下语句：
 
-        alias SOCKS5='all_proxy=socks5://127.0.0.1:10808 ALL_PROXY=socks5://127.0.0.1:10808'
-        alias PROXY='http_proxy=http://127.0.0.1:10809 HTTP_PROXY=http://127.0.0.1:10809 \
-                    https_proxy=http://127.0.0.1:10809 HTTPS_PROXY=http://127.0.0.1:10809'
+    alias SOCKS5='all_proxy=socks5://127.0.0.1:10808 ALL_PROXY=socks5://127.0.0.1:10808'
+    alias PROXY='http_proxy=http://127.0.0.1:10809 HTTP_PROXY=http://127.0.0.1:10809 \
+            https_proxy=http://127.0.0.1:10809 HTTPS_PROXY=http://127.0.0.1:10809'
 
 其中，`10808`为socks5代理端口，`10809`为http代理端口，需要根据实际情况修改。
 source后测试：
@@ -45,4 +55,4 @@ source后测试：
 
 也可以使用export命令，使得代理设置对当前会话一直有效，例如：
 
-        export ALL_PROXY=socks5://127.0.0.1:10808
+    export ALL_PROXY=socks5://127.0.0.1:10808
