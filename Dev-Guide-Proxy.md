@@ -8,23 +8,16 @@
 接着，我们安装proxychains
 
     sudo apt install -y proxychains
-    mkdir ~/.proxychains
 
-选择一款文本编辑器打开`~/.proxychains/proxychains.conf`，例如调用Windows下的VSCode
+编辑`/etc/proxychains/proxychains.conf`
 
-    code ~/.proxychains/proxychains.conf
+    sudo nano /etc/proxychains/proxychains.conf
 
 写入
 
     socks5 127.0.0.1 10808
 
 并保存。
-
-这里文本编辑的过程也可以用一行简单的命令来完成：
-
-    echo "socks5 127.0.0.1 10808" > ~/.proxychains/proxychains.conf
-
-这里的`10808`即为刚才查看到的socks5端口。
 
 建议为proxychains设置快捷命令，方便使用。bash用户编辑`~/.bashrc`，zsh用户编辑`~/.zshrc`，在文件末尾加上：
 
