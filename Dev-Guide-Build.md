@@ -1,8 +1,8 @@
-# 开发指南-构建篇
+## 开发指南-构建篇
 
 下面简单介绍一下常见的C/C++软件和库的构建、安装方法
 
-## Makefile (Autotools)
+### Makefile (Autotools)
 
 下图是一个基于Makefile的开源库。判断依据一般是通过里面的Makefile文件和configure文件。
 ![Makefile](Dev-Guide-Build/01_make.png)
@@ -13,7 +13,7 @@
     make -j         # 这一步就是读取Makefile进行编译。 -j表示使用所有线程，加快速度
     sudo make install   # (可选) 这一步通常是将库安装到系统中
 
-## CMake
+### CMake
 
 CMake是个更方便的跨平台构建工具，已经逐渐成为主流。下图是ORB_SLAM2的目录结构，可以看到其中的CMakeLists.txt:
 ![CMake](Dev-Guide-Build/02_cmake.png)
@@ -25,7 +25,7 @@ CMake项目的构建步骤一般是:
     make -j
     sudo make install   # (可选) 这一步通常是将库安装到系统中
 
-## 练习
+### 练习
 
 大家可以尝试编译并运行ORB-SLAM2了：
 

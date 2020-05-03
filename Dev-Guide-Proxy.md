@@ -1,4 +1,4 @@
-# 开发指南-代理篇
+## 开发指南-代理篇
 
 在[入门篇](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-Basic)中，我们配置了Ubuntu的国内软件源。以清华源为例，还有很多软件的软件源有国内镜像，如pypi、anaconda、docker-ce、ROS等。不过，开源社区中更多的资源并没有镜像；同时，还有一些存储在AWS、Azure、GCP等云上的静态数据，直接访问是非常缓慢的，这时候就要借助代理服务器。
 
@@ -7,6 +7,7 @@
 
 接着，我们安装proxychains
 
+    sudo apt update
     sudo apt install -y proxychains
 
 编辑`/etc/proxychains/proxychains.conf`

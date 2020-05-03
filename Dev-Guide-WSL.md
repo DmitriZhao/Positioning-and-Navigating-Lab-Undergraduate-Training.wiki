@@ -1,6 +1,6 @@
-# 开发指南-WSL入门篇
+## 开发指南-WSL入门篇
 
-## 启用WSL
+### 启用WSL
 
 1. 按`Win + R`打开“运行”窗口，输入OptionalFeatures回车
 
@@ -13,7 +13,7 @@
 4. 安装完成后，可以在开始菜单中看到Ubuntu快捷方式。
     ![开始菜单](Dev-Guide-WSL/02_start_menu.png)
 
-## WSL入门
+### WSL入门
 
 1. 可以安装Windows Terminal作为终端
     ![安装Windows Terminal](Dev-Guide-WSL/03_terminal.png)

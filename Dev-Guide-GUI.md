@@ -1,4 +1,4 @@
-# 开发指南-图形界面篇
+## 开发指南-图形界面篇
 
 有时候，我们需要在WSL环境下运行一些具有图形界面的程序，下面就来配置它
 
@@ -24,7 +24,8 @@
 
 接下来进行测试，安装mesa-utils
 
-    sudo apt-get install mesa-utils
+    sudo apt update
+    sudo apt-get install -y mesa-utils
 
 接着尝试运行glxgears，看到转动的齿轮则成功
 

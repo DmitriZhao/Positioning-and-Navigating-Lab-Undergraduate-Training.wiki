@@ -1,4 +1,4 @@
-# 个性化 (可选)
+## 个性化 (可选)
 
 ### 从bash切换到zsh
 
@@ -6,6 +6,7 @@ zsh相比默认的bash，能够更方便地安装各种插件，显示各种状�
 
 首先安装zsh：
 
+    sudo apt update
     sudo apt install -y zsh
 
 接着安装oh-my-zsh与插件：
