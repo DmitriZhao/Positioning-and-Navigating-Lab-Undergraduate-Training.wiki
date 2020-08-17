@@ -9,17 +9,19 @@ zsh相比默认的bash，能够更方便地安装各种插件，显示各种状�
     sudo apt update
     sudo apt install -y zsh
 
-接着安装oh-my-zsh与插件：
+接着安装oh-my-zsh与插件, 参考[代理配置篇](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-Proxy)使用proxychains：
 
-（如果这里因为网络问题卡住，可以参考[代理配置篇](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-Proxy)）
+    cd /tmp    
+    
+    proxychains wget  https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh -O zsh-install.sh
+    
+    proxychains sh zsh-install.sh
 
-    sh -c "$(wget -qO- https://s3.lzzhao.app/oh-my-zsh-install.sh)"
+    proxychains git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
 
-    git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting
+    proxychains git clone https://github.com/zsh-users/zsh-autosuggestions $ZSH_CUSTOM/plugins/zsh-autosuggestions
 
-    git clone https://github.com/zsh-users/zsh-autosuggestions $ZSH_CUSTOM/plugins/zsh-autosuggestions
-
-    git clone https://github.com/zsh-users/zsh-completions ${ZSH_CUSTOM:=~/.oh-my-zsh/custom}/plugins/zsh-completions
+    proxychains git clone https://github.com/zsh-users/zsh-completions ${ZSH_CUSTOM:=~/.oh-my-zsh/custom}/plugins/zsh-completions
 
 备份旧的zshrc
 
