@@ -31,3 +31,22 @@
 
     当使用国内源时，速度应该比较理想：
     ![apt](Dev-Guide-Basic/02_apt.png)
+
+4. 补充
+
+    # 配置pip源
+    
+    mkdir -p $HOME/.config/pip/
+    cat << EOF > $HOME/.config/pip/pip.conf
+    [global]
+    index-url=http://mirrors.aliyun.com/pypi/simple/
+    [install] 
+    trusted-host=mirrors.aliyun.com
+    EOF
+    
+    # 配置npm源
+    
+    # 首先参考[tuna nodesource](https://mirrors.tuna.tsinghua.edu.cn/help/nodesource/)来安装
+    npm config set registry https://registry.npm.taobao.org
+    # 可以安装cnpm与cyarn：
+    sudo npm install -g cnpm cyarn
