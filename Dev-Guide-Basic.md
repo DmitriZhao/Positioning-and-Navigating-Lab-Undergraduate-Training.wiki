@@ -44,7 +44,7 @@
     `trusted-host=mirrors.aliyun.com`
     `EOF`
     
-    `# 配置npm源`
+`    # 配置npm源`
     
     `# 首先参考[tuna nodesource](https://mirrors.tuna.tsinghua.edu.cn/help/nodesource/)来安装`
     `npm config set registry https://registry.npm.taobao.org`
