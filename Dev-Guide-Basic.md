@@ -32,9 +32,9 @@
     当使用国内源时，速度应该比较理想：
     ![apt](Dev-Guide-Basic/02_apt.png)
 
-4. 补充
+## 补充
 
-`    # 配置pip源`
+### 配置pip源
 
     mkdir -p $HOME/.config/pip/
 
@@ -50,14 +50,11 @@
 
     EOF
 
----
+### 配置conda源
 
+参考[tuna anaconda](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/) 
 
-`   # 配置conda源`
-
-[link](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/) 
-
-`   # 配置npm源 `
+### 配置npm源
 
 首先参考[tuna nodesource](https://mirrors.tuna.tsinghua.edu.cn/help/nodesource/)来安装
 
