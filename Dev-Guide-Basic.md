@@ -43,7 +43,10 @@
     [install]
     trusted-host=mirrors.aliyun.com
     EOF
-    
+
+`    # 配置conda源`
+[link](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/)    
+
 `    # 配置npm源`
     
     # 首先参考[tuna nodesource](https://mirrors.tuna.tsinghua.edu.cn/help/nodesource/)来安装
