@@ -34,7 +34,7 @@
 
 4. 补充
 
-    # 配置pip源
+`    # 配置pip源`
 
     mkdir -p $HOME/.config/pip/
 
