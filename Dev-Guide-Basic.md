@@ -53,11 +53,11 @@
 ---
 
 
-`# 配置conda源`
+`   # 配置conda源`
 [link](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/) 
 
-`# 配置npm源 `
-`# 首先参考[tuna nodesource](https://mirrors.tuna.tsinghua.edu.cn/help/nodesource/)来安装`
-`npm config set registry https://registry.npm.taobao.org`
-`# 可以安装cnpm与cyarn：`
-`sudo npm install -g cnpm cyarn`
+`   # 配置npm源 `
+    # 首先参考[tuna nodesource](https://mirrors.tuna.tsinghua.edu.cn/help/nodesource/)来安装
+    npm config set registry https://registry.npm.taobao.org
+    # 可以安装cnpm与cyarn：
+    sudo npm install -g cnpm cyarn
