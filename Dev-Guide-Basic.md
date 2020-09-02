@@ -34,7 +34,7 @@
 
 4. 补充
 
-`  # 配置pip源`
+    # 配置pip源
 
     mkdir -p $HOME/.config/pip/
 
@@ -49,6 +49,9 @@
     trusted-host=mirrors.aliyun.com
 
     EOF
+
+---
+
 
 `# 配置conda源`
 [link](https://mirrors.tuna.tsinghua.edu.cn/help/anaconda/) 
