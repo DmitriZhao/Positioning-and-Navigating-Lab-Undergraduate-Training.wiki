@@ -38,12 +38,12 @@
 
     mkdir -p $HOME/.config/pip/
 
-        cat << EOF > $HOME/.config/pip/pip.conf
-        [global]
-        index-url=http://mirrors.aliyun.com/pypi/simple/
-        [install]
-        trusted-host=mirrors.aliyun.com
-        EOF
+`    cat << EOF > $HOME/.config/pip/pip.conf`
+    `[global]`
+    `index-url=http://mirrors.aliyun.com/pypi/simple/`
+    `[install]`
+    `trusted-host=mirrors.aliyun.com`
+    `EOF`
 
 ### 配置conda源
 
