@@ -38,7 +38,7 @@ zsh相比默认的bash，能够更方便地安装各种插件，显示各种状�
         zsh-autosuggestions
         zsh-syntax-highlighting
         )
-    source $ZSH/oh-my-zsh.sh
+    source \$ZSH/oh-my-zsh.sh
     EOF
 
 将zsh设为默认shell (重新登录后生效):
