@@ -1,9 +1,5 @@
 ## 个性化 (可选)
 
-### 安装QQ，微信
-
-[教程](https://zhuanlan.zhihu.com/p/144286142)
-
 ### 从bash切换到zsh
 
 zsh相比默认的bash，能够更方便地安装各种插件，显示各种状态信息，实现代码高亮、自动补全等辅助功能，提高命令行使用效率。
@@ -67,3 +63,7 @@ zsh相比默认的bash，能够更方便地安装各种插件，显示各种状�
     screenfetch
 
 ![screenfetch](Dev-Guide-Customization/01_screenfetch.png)
+
+### 安装QQ，微信
+
+(对于裸机安装的Ubuntu)[教程](https://zhuanlan.zhihu.com/p/144286142)
