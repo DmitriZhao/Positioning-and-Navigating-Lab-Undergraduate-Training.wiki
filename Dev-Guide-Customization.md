@@ -66,4 +66,4 @@ zsh相比默认的bash，能够更方便地安装各种插件，显示各种状�
 
 ### 安装QQ，微信
 
-(对于裸机安装的Ubuntu)[教程](https://zhuanlan.zhihu.com/p/144286142)
+(对于裸机安装的Ubuntu)[教程](https://github.com/zq1997/deepin-wine)
