@@ -1,6 +1,6 @@
-# Cluster & Server: Tutorials for Users
+# Cluster & Servers: Tutorials for Users
 
-# Cluster & Server: Maintainance Guide for Admin
+# Cluster & Servers: Maintainance Guide for Admin
 
 ## Common References
 
