@@ -7,6 +7,7 @@
 - Lambda Labs GPU Benchmark 
 - Lambda Echelon Reference Design Whitepaper
 - Linus Tech Tips
+- ServeTheHome
 - 无情开评
 
 ## Mission Submittion
