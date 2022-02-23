@@ -11,10 +11,11 @@
 
 ## Mission Submittion
 
-- ETH Leonhard
-- UMich Autograder
+- Slurm
 - Determined AI
 - Microsoft OpenPAI
+- ETH Leonhard
+- UMich Autograder
 
 ## Storage
 ### Hot data and cold data
