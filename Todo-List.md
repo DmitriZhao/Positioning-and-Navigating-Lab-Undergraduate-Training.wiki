@@ -1,7 +1,20 @@
-# Cluster & Server: Tutorials for Users]
-# Cluster & Server: Maintainance Guide for Admin]
-## Common References: Lambda Labs GPU Benchmark, Lambda Echelon Reference Design Whitepaper, Linus Tech Tips, 无情开评
-## Mission Submittion: ETH Leonhard, UMich Autograder, Determined AI, Microsoft OpenPAI
+# Cluster & Server: Tutorials for Users
+
+# Cluster & Server: Maintainance Guide for Admin
+
+## Common References
+
+- Lambda Labs GPU Benchmark 
+- Lambda Echelon Reference Design Whitepaper
+- Linus Tech Tips
+- 无情开评
+
+## Mission Submittion
+
+- ETH Leonhard
+- UMich Autograder
+- Determined AI
+- Microsoft OpenPAI
 ## Storage
 ### Hot data and cold data
 ### /etc/fstab noatime
