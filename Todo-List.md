@@ -24,6 +24,7 @@
 > TL;DR: Check Lambda Labs benchmarks for performance and Taobao for price
 
 ### CPUs and Memory
+> Core/Mem per GPU, PCIe lanes, Memory channels
 
 ## Storage
 
