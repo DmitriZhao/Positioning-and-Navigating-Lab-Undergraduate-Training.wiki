@@ -11,4 +11,4 @@
 * [Dev Guide CreateProject](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Dev-Guide-CreateProject)
 
 #### Workflow
-* [Dev TODO(Temp)] TODO (https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Todo-List)
+* [Dev TODO(Temp)](https://github.com/DmitriZhao/Accessibility-via-CV-DL-Robotics/wiki/Todo-List)
